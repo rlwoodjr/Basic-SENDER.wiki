@@ -1,5 +1,5 @@
-Welcome to the Basic-SENDER wiki!
 
+You will want to use the Buster OS version on the PI.
 
 To install the Basic-SENDER on Raspberry Pi
 
