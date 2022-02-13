@@ -1,7 +1,5 @@
 
-You will want to use the Buster OS version on the PI.
-
-To install the Basic-SENDER on Raspberry Pi
+## To install the Basic-SENDER on Raspberry Pi
 
 You will want to use the Buster OS version on the PI.
 
