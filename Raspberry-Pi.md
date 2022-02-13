@@ -7,7 +7,7 @@ You will want to use the Buster OS version on the PI.
 
 1. Enable the GL Driver
 
-**Run** `sudo raspi-config``
+**Run** `sudo raspi-config`
 
   Go to > 6. Advanced Options -> A2: GL Driver -> Enable "G2: GL (Fake KMS) OpenGL desktop driver with fake KMS"
 
