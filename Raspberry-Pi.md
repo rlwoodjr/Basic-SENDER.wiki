@@ -4,9 +4,9 @@
 You will want to use the Bullseye v11 OS version on the PI.
 
 
-## 1. Download and setup
+## 1. Download and setup by opening a termnal and enter the command:
 
-        **Run** Type `curl -sL https://raw.githubusercontent.com/rlwoodjr/Basic-SENDER/master/pi-install.sh | bash -` into the Terminal Window and press 
+        `curl -sL https://raw.githubusercontent.com/rlwoodjr/Basic-SENDER/master/pi-install.sh | bash -` into the Terminal Window and press 
         enter.
 
 
